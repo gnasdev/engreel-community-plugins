@@ -1,0 +1,24 @@
+[
+  {
+    "id": "hello-gnas",
+    "name": "Xin chào",
+    "author": "gnasdev",
+    "description": "Plugin mẫu: một lệnh, một trang, một tuỳ chọn và dữ liệu riêng.",
+    "repo": "gnasdev/engreel-community-plugins",
+    "apps": [
+      "engreel"
+    ],
+    "readme": "samples/hello-gnas/README.md"
+  },
+  {
+    "id": "engreel-skill-snapshot",
+    "name": "Ảnh chụp kỹ năng",
+    "author": "gnasdev",
+    "description": "Một trang gọn hiện điểm và bậc từng kỹ năng, kèm nút đọc to.",
+    "repo": "gnasdev/engreel-community-plugins",
+    "apps": [
+      "engreel"
+    ],
+    "readme": "samples/engreel-skill-snapshot/README.md"
+  }
+]

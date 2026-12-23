@@ -1,0 +1,28 @@
+{
+  "hello-gnas": [
+    {
+      "version": "1.0.0",
+      "tag": "hello-gnas-1.0.0",
+      "minAppVersion": "1.0.0",
+      "reviewedAt": "2026-12-23",
+      "files": {
+        "manifest.json": "20050f462a5bc854152e5cc5728cc4d3468bcaefce25a4b381d3cfe70fad0691",
+        "main.js": "9c96df5444f2639ecb40df305975e09f0e1e6d9cd7a1f4d5f50503dd47a05584",
+        "styles.css": "54322dd3d27aec2a5c79133861fd0f910f025df21408e52835077c85160c5890"
+      }
+    }
+  ],
+  "engreel-skill-snapshot": [
+    {
+      "version": "1.0.0",
+      "tag": "engreel-skill-snapshot-1.0.0",
+      "minAppVersion": "1.0.0",
+      "reviewedAt": "2026-12-23",
+      "files": {
+        "manifest.json": "1fd5b7a902b5654821d990dc1aedc7f7e587b9a6b0d4da01915dbe9129e94844",
+        "main.js": "7e7fedba65c91a1ba174a9d3fbc767641d827c7ec18b51e9e5ab4f181cfaaef0",
+        "styles.css": "c678a4428ed96b578791d2408378e5b21fd455689729ce365550300d49797c79"
+      }
+    }
+  ]
+}

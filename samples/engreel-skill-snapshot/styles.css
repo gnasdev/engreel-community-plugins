@@ -1,0 +1,12 @@
+.engreel-skill-snapshot {
+  margin-top: 0.75rem;
+}
+.engreel-skill-snapshot li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+  padding: 0.5rem 0;
+}
